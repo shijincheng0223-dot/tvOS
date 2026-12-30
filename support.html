@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Qivo — Support &amp; Help / 技术支持</title>
+  <style>
+    :root { color-scheme: dark light; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Helvetica Neue', sans-serif;
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      line-height: 1.7;
+      color: #1d1d1f;
+      background: #f8fbf9;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background: #0a0d0b; }
+      .card { background: #141a16; border-color: #243028; }
+      code { background: #1d2620; color: #f5f5f7; }
+      a { color: #5ee384; }
+      .badge { background: rgba(52, 199, 89, 0.16); color: #5ee384; }
+    }
+    h1 { font-size: 2rem; margin: 0 0 0.25rem; letter-spacing: -0.02em; }
+    .meta { color: #6e6e73; font-size: 0.94rem; margin-bottom: 1.8rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: rgba(21, 128, 61, 0.12);
+      color: #15803d;
+      margin-bottom: 10px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e1ebe4;
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 22px;
+    }
+    h2 { font-size: 1.25rem; margin: 1.3rem 0 0.6rem; }
+    h2:first-child { margin-top: 0; }
+    ul { padding-left: 1.25rem; margin: 0.4rem 0 0.8rem; }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      background: #eef4f0;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    a { color: #15803d; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { color: #6e6e73; font-size: 0.88rem; text-align: center; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="badge">Apple TV (tvOS 17.0+)</div>
+  <h1>Qivo Support</h1>
+  <div class="meta">
+    Native Apple TV Personal Media Player &middot; Bundle ID: <code>com.scene.player</code> &middot;
+    <a href="./privacy.html">Privacy Policy / 隐私政策</a>
+  </div>
+
+  <div class="card">
+    <h2>About Qivo</h2>
+    <p>
+      Qivo is a native, ad-free, privacy-focused Apple TV (tvOS) media player built for streaming your own
+      personal media libraries from private WebDAV servers, self-hosted Emby servers, or standard HTTP/HTTPS
+      direct media URLs (<code>.m3u8</code> / <code>.mp4</code>). Qivo does not provide video downloading,
+      media redistribution, or third-party commercial streaming catalogs.
+    </p>
+
+    <h2>Getting Started &amp; FAQ</h2>
+    <ul>
+      <li><strong>Connecting a WebDAV Server (NAS / Synology / Alist):</strong> Open the <em>Servers</em> tab, select <em>Add WebDAV Server</em>, and enter your HTTPS or LAN HTTP server URL, port, username, and password.</li>
+      <li><strong>Connecting an Emby Server:</strong> Open the <em>Servers</em> tab, select <em>Add Emby Server</em>, and enter your Emby server address and account credentials.</li>
+      <li><strong>Playing Direct Network Streams:</strong> Select <em>Direct Stream URL</em> in the <em>Servers</em> tab and enter any standard <code>.m3u8</code> or <code>.mp4</code> URL.</li>
+      <li><strong>On-Device Metal AI 4K Upscaling:</strong> While playing a video, swipe down on the Siri Remote to open the transport bar menu and select <em>AI 4K</em> to switch Metal GPU upscaling engines, adjust enhancement strength, or enable live split-screen comparison. Native 4K / HDR streams automatically preserve original HDR output in Auto mode.</li>
+      <li><strong>LAN Connection Troubleshooting:</strong> If your local NAS or Emby server cannot be reached, open Apple TV <em>Settings &rarr; Apps &rarr; Qivo</em> and verify that <em>Local Network</em> permission is enabled.</li>
+    </ul>
+
+    <h2>Open-Source &amp; Public Domain Demo Media Attribution</h2>
+    <p>
+      The optional built-in demo library uses strictly non-commercial public-domain and open-source test media so
+      users can test native playback immediately without configuring a server first:
+    </p>
+    <ul>
+      <li><strong>Blender Foundation Open Movies</strong> (<em>Big Buck Bunny</em>, <em>Tears of Steel</em>) &mdash; licensed under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">Creative Commons Attribution 3.0 (CC-BY 3.0)</a>.</li>
+      <li><strong>NASA Public Domain Footage &amp; Imagery</strong> &mdash; sourced from the NASA Image and Video Library in accordance with <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" target="_blank" rel="noopener">NASA Media Usage Guidelines</a>. Qivo is not affiliated with or endorsed by NASA.</li>
+      <li><strong>HLS Reference Test Streams</strong> &mdash; publicly distributed Apple Developer HTTP Live Streaming sample streams.</li>
+    </ul>
+
+    <h2>Contact Support</h2>
+    <p>
+      For technical support, bug reports, or feedback, please email
+      <a href="mailto:shijincheng0223@yahoo.com">shijincheng0223@yahoo.com</a>.
+      We respond within 1&ndash;2 business days.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>使用帮助（简体中文）</h2>
+    <ul>
+      <li><strong>添加私有媒体服务器：</strong>在顶部「服务器」页选择「添加 WebDAV 服务器」或「添加 Emby 服务器」，输入服务器地址、端口与账号密码即可浏览并在线播放个人媒体库。所有凭据仅加密保存在本机 Apple TV 钥匙串（Keychain）中。</li>
+      <li><strong>播放网络直链：</strong>在「服务器」页选择「网络流直链」，输入标准 HTTPS 或局域网 HTTP 的 <code>.m3u8</code> / <code>.mp4</code> 链接即可直接播放。</li>
+      <li><strong>端侧 Metal AI 4K 画质增强：</strong>播放视频时按遥控器下键呼出菜单，选择「AI 4K」即可切换端侧 Metal 超分引擎、调整增强强度或开启同屏分屏对比；自动模式下遇到原生 4K / HDR 片源将自动直通保留原色域。</li>
+      <li><strong>局域网无法连接排查：</strong>请前往 Apple TV「系统设置 &rarr; App &rarr; Qivo」确认已开启「本地网络」权限，并检查服务器地址与端口号是否正确。</li>
+      <li><strong>技术支持联系邮箱：</strong><a href="mailto:shijincheng0223@yahoo.com">shijincheng0223@yahoo.com</a></li>
+    </ul>
+  </div>
+
+  <div class="footer">&copy; 2026 Qivo &middot; <a href="./index.html">Home</a> &middot; <a href="./privacy.html">Privacy Policy</a></div>
+</body>
+</html>
